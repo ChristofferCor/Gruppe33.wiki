@@ -22,4 +22,6 @@
 * Jesper Rød var ikke tilstede. Der blev forsøgt at tage kontakt til ham.
 
 **Arbejde til næste gang:**
-* Færdiggørelse af gruppe- og vejlederkontrakt.
+* Færdiggørelse af gruppe- og vejlederkontrakt
+
+# Fredag
