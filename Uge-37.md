@@ -15,7 +15,7 @@
 * Læse op på emnet pojektstart.
 
 **Dagsorden:**
-* 1. vejledermøde.
+* Første vejledermøde.
 
 **Resume:**
 * Det første vejledermøde er blevet afholdt og udkast til gruppe- og vejlederkontrakt er blevet udarbejdet.
