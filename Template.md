@@ -8,3 +8,5 @@
 **Dagsorden:**
 
 **Resume:**
+
+**Arbejde til næste gang:**
