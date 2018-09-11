@@ -2,19 +2,24 @@
 **Lokation:** Ø32-600-2.
 
 **Tilstede:**
-Sebastian, Simon, Morten, Christoffer, Tobias.
+* Sebastian
+* Simon
+* Morten
+* Christoffer
+* Tobias.
 
 **Fraværende:**
-Jesper Rød (har taget kontakt).
+* Jesper Rød (har taget kontakt).
 
 **Forberedelse:**
-Læse op på emnet pojektstart.
+* Læse op på emnet pojektstart.
 
 **Dagsorden:**
-1. vejledermøde.
+* 1. vejledermøde.
 
 **Resume:**
-Det første vejledermøde er blevet afholdt og udkast til gruppe- og vejlederkontrakt er blevet udarbejdet.
+* Det første vejledermøde er blevet afholdt og udkast til gruppe- og vejlederkontrakt er blevet udarbejdet.
+* Jesper Rød var ikke tilstede. Der blev forsøgt at tage kontakt til ham.
 
 **Arbejde til næste gang:**
-Færdiggørelse af gruppe- og vejlederkontrakt.
+* Færdiggørelse af gruppe- og vejlederkontrakt.
