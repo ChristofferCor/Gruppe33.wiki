@@ -9,7 +9,7 @@
 * Tobias.
 
 **Fraværende:**
-* Jesper Rød (har taget kontakt).
+* Jesper Rød (har taget kontakt) (Svar modtaget: Droppet ud)
 
 **Forberedelse:**
 * Læse op på emnet pojektstart.
