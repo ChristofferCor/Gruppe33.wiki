@@ -23,3 +23,4 @@
 
 **Arbejde til næste gang:**
 * Færdiggørelse af projektforslaget.
+* Kigge på World of Zuul kilde koden.
