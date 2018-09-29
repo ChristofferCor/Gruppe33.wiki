@@ -1,5 +1,5 @@
 # Velkommen til Gruppe 33's semesterprojekt wiki!
-Du vil her finde logbog over projektet under hver uge.
+Du vil her finde logbog over projektet under hver uge. Du kan også finde informationer omkring brugen af version styrings systemet **Git**, samt **GitHub.com**
 
 Skal du lave en ny log? Så kopier _Template_
 
