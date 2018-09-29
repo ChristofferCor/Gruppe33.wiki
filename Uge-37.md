@@ -23,5 +23,3 @@
 
 **Arbejde til næste gang:**
 * Færdiggørelse af gruppe- og vejlederkontrakt
-
-# Fredag
