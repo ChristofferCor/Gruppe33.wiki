@@ -84,7 +84,7 @@ En pull request giver et overblik over ændringer foretaget mellem den base man 
 Til sidst kan man vælge at _merge_ ændringerne til basen. Nogen gange kan dette gøres automatisk af GitHub. Dette kun i tilfælde hvor der ikke er nogle konflikter. Hvis der er nogle konflikter skal man først tage stilling til hvilken version af den eller de filer som har konflikter der skal beholdes.
 
 ##### Note
-Pull requests vil, blive noget vi bruger rigtig meget i forbindelse med synkronisering af kode lavet af os, hver for sig. Fordelen er at i stedet for at _commit_ direkte til _master branch_ så laver man sin egen _branch_ med et deskriptivt navn der beskriver kort og præcist de ændringer der laves på koden. Herefter laver man en _PR_ (pull request) hvorefter vi andre kan review ændringerne og derefter beslutte om vi er parate til at flette ændringerne ind i _master branch_
+Pull requests vil blive noget, vi bruger rigtig meget i forbindelse med synkronisering af kode lavet af os, hver for sig. Fordelen er at i stedet for at _commit_ direkte til _master branch_ så laver man sin egen _branch_ med et deskriptivt navn der beskriver kort og præcist de ændringer der laves på koden. Herefter laver man en _PR_ (pull request) hvorefter vi andre kan review ændringerne og derefter beslutte om vi er parate til at flette ændringerne ind i _master branch_.
 
 #### Projects
 **Kommer senere**
@@ -109,6 +109,9 @@ Lav eventuelt et privat repository selv for at se indholdet af denne.
 **Kommer senere**
 
 I korte træk, en måde at holde styr på fremskridt.
+
+### Revision / History
+Alt på GitHub har en historik. Du kan altid tjekke historikken på en fil, sammenligne og rulle tilbage.
 
 ## Yderligere hjælp
 GitHub har selv en udførlig guide til alt som kan findes her: https://help.github.com/
