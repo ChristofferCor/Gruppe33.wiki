@@ -5,6 +5,8 @@ Jeg har forsøgt at lave en kort forklaring over funktionaliteten af GitHub, da 
 
 Jeg håber det er til at forstå og ellers så må vi ændre i den som vi kommer videre i projektet. Jeg er helt sikker på at det hele giver mening når vi har fået brugt det.
 
+GitHub selv har også en god liste over termer: https://help.github.com/articles/github-glossary/
+
 ##### Note
 Denne side beskriver ikke noget om selve **Git**, altså hvordan man henter eller ligger ny kode op på Github. Jeg regner med at lave en side til det, med udgangspunkt i GitHub Desktop applikationen. Meget af informationen her burde også komme i programmeringstimerne.
 
@@ -114,7 +116,9 @@ I korte træk, en måde at holde styr på fremskridt.
 Alt på GitHub har en historik. Du kan altid tjekke historikken på en fil, sammenligne og rulle tilbage.
 
 ## Yderligere hjælp
-GitHub har selv en udførlig guide til alt som kan findes her: https://help.github.com/
+GitHub har selv en udførlig guide til alt, som kan findes her: https://help.github.com/
+
+Brug for at forstå arbejdsgangen med Git og GitHub? Se dette flow: https://help.github.com/articles/github-flow/
 
 Derudover findes der også et utal af guides, videoer og ELI5 (**E**xplain it **L**ike **I**'m **5** [years old]) ved en hurtig søgning på google (Duckduckgo, Bing, etc... 😛)
 
