@@ -5,9 +5,10 @@
 * Sebastian
 * Simon
 * Tobias
+* Morten
 
 **Ikke tilstede:**
-* Morten (syg)
+* Alle var tilstede
 
 **Forberedelse:**
 * Udtænke flere ideer til spil og spilelementer.
