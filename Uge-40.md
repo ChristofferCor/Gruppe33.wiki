@@ -7,9 +7,6 @@
 * Tobias
 * Morten
 
-**Ikke tilstede:**
-* Alle var tilstede
-
 **Forberedelse:**
 * E-aktivitet 04 læs om problemformulering.
 * Lave et udkast til projektgrundlaget.
