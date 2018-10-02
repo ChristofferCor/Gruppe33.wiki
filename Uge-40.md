@@ -1,8 +1,13 @@
 tilstede:
+
 Christoffer
+
 Sebastian
+
 Simon
+
 Tobias
+
 Morten
 
 Ikke tilstede:
