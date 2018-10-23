@@ -3,6 +3,16 @@ Du vil her finde logbog over projektet under hver uge. Du kan også finde inform
 
 Skal du lave en ny log? Så kopier _Template_
 
+## Delgrupper
+Udviklingsarbejdet er organiseret i to del grupper á 3 og 2 mands grupper.
+
+### Gruppe A:
+* Simon
+* Christoffer
+* Morten
+### Gruppe B:
+* Sebastian
+* Tobias
 
 ## Samarbejds- og vejlederaftale:
 Det gældende samarbejds- og vejlederaftale dokument kan findes som google docs dokument her:
