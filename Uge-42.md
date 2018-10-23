@@ -14,7 +14,7 @@
 * Kigge lidt på koden.
 
 ### Dagsorden:
-* 5. vejledermøde afholdt.
+* Femte vejledermøde afholdt.
 * Feedback på projektgrundlag.
 
 ### Resume:
