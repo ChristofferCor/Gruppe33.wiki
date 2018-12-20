@@ -15,3 +15,4 @@
 * GUI blev lavet færdig.
 * Der er blevet lavet victory og defeat skærm.
 * Problemerne fra sidst blev til dels løst.
+* Der blev kigget og forberedt på rapport skrivning.
